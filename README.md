@@ -2,7 +2,7 @@
 
 Fotoğraf gerektirmeyen, 3D ve etkileşimli doğum günü sitesi. Krom hediye kutusu, doğum günü pastası, sürpriz düğmesi ve dilek makinesi içerir.
 
-Yayın adresi: https://alp-a-max.github.io/berk-iyi-ki-dogdun/
+Yayın adresi: https://alp-a-max.github.io/arinc-iyi-ki-dogdun/
 
 ## Yerel çalıştırma
 
